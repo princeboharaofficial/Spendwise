@@ -1,1 +1,1 @@
-# Spendwise
+# SpendWise
