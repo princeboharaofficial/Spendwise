@@ -19,8 +19,8 @@
 
     <section class="card">
       <div class="muted">This Month</div>
-      <div class="big">Rs. 0</div>
-      <div class="muted">Income: Rs. 0 · Balance: Rs. 0</div>
+      <div class="big" id="month-total">Rs. 0</div>
+      <div class="muted" id="month-summary">Income: Rs. 0 · Balance: Rs. 0</div>
     </section>
 
     <a href="add-expense.html" class="btn primary">+ Add Expense</a>
@@ -31,15 +31,18 @@
       <a href="#">View All →</a>
     </div>
 
-    <p class="muted">No purchases yet.</p>
+    <p class="muted" id="empty-message">No purchases yet.</p>
+    <ul class="list" id="recent-list"></ul>
 
   </main>
 
   <nav class="tabs">
-    <a href="#" class="active"><br>Home</a>
-    <a href="#"><br>Products</a>
-    <a href="#"><br>Insights</a>
-    <a href="#"><br>History</a>
+    <a href="#" class="active">🏠<br>Home</a>
+    <a href="#">📦<br>Products</a>
+    <a href="#">📊<br>Insights</a>
+    <a href="#">🕘<br>History</a>
   </nav>
+
+  <script src="home.js"></script>
 </body>
 </html>
